@@ -16,3 +16,36 @@
 
 ## 🗂️ Project Structure
 
+TreasureHuntApp/
+├── app/ # Main Android module
+│ ├── src/
+│ ├── build.gradle.kts
+│ └── google-services.json (ignored)
+├── gradle/
+│ └── libs.versions.toml
+├── .github/
+│ └── workflows/
+│ └── ci.yml
+├── build.gradle.kts
+└── README.md
+
+
+---
+
+## 🗄️ Firebase Backend
+
+- **Firestore** – stores hunts and player progress  
+- **Authentication** – handles Google Sign-In  
+- **Storage** – reserved for media (optional)  
+
+Secrets such as `google-services.json` are **not committed**.  
+They are stored as **GitHub Secrets** and decoded during CI.
+
+---
+
+## 🔐 Security Practices
+
+- `google-services.json` excluded via `.gitignore`
+- Secrets handled in CI using Base64 encoding
+- Protected `main` branch to prevent direct pushes
+
