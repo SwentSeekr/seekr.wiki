@@ -1,6 +1,3 @@
-# 🌿 **Branch Management**
-
-```markdown
 # 🌿 Branch Management
 
 ---
