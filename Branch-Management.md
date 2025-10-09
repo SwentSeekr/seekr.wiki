@@ -34,3 +34,12 @@
 5. Merge through GitHub interface  
 
 This ensures stable, reproducible builds and prevents broken code on `main`.
+
+---
+
+## ✏️ Naming conventions 
+
+1. Feature/ for the adds
+2. Bug-fix/ for the bugs 
+3. Upgrade/ for the upgrades on the features
+4. Minor-fix/ for fixing something that doesn't work as wanted but doesn't have bugs 
