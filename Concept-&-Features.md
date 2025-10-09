@@ -11,6 +11,16 @@ Each hunt consists of:
 - **Start point (A)**
 - **End point (E)**
 - **Intermediate checkpoints**
+- **Status**
+- **Uid**
+- **Title**
+- **Description**
+- **Time**
+- **Distance**
+- **Difficulty**
+- **Author**
+- **Image**
+- **Review Rate**
 
 At each checkpoint, players unlock clues, challenges, or trivia — promoting curiosity and movement.
 
