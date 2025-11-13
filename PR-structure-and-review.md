@@ -1,3 +1,13 @@
+## PR structure
+1. User Story/Linked with the PR
+2. Task
+3. Description
+4. Changes 
+5. (Video)
+6. Checklist
+7. (Next Steps)
+8. Additional Notes 
+
 ## PR-reviews
 Code review check list : 
 * Is it functional?
