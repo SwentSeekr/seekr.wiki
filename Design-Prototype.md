@@ -18,5 +18,5 @@ It aligns with Android Material Design 3 standards and enhances the treasure-hun
 ## 🧭 Design Principles
 - Clean, intuitive layouts
 - Map-focused interactions
-- Category-based color palette (Cultural, Sportive, Fun)
+- Category-based color palette (Discovery, Sportive, Fun)
 - Minimal clutter with progressive information disclosure
