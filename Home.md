@@ -31,3 +31,7 @@ Users can create and join treasure hunts that blend fun, learning, and explorati
 
 > 📅 *Project Status:* Firebase Sign-In, CI/CD, and Firestore backend setup complete.  
 > Ongoing work: hunt creation UI, offline mode, and map-based features.
+
+--- 
+
+> This wiki was made with the help of AI
