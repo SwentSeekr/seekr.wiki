@@ -10,7 +10,7 @@
 | `firebase-signin` | Firebase backend setup |
 | `feature/*` | New features |
 | `fix/*` | Bug fixes |
-
+| `improve/*` | Improvement task |
 ---
 
 ## 🔒 Protection Rules (Main Branch)
