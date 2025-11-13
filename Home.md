@@ -25,7 +25,6 @@ Users can create and join treasure hunts that blend fun, learning, and explorati
 - [ PR-structure-and-review](./PR-structure-and-review)
 - [🧰 Tech-Stack](./Tech-Stack)
 - [🎨 Design-Prototype](./Design-Prototype)
-- [🚀 Roadmap](./Roadmap)
 - [👥 Team](./Team)
 
 ---
