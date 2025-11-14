@@ -4,7 +4,8 @@
 
 ## Figma Diagram (screenshot)
 
-![alt](url)
+<img width="777" height="400" alt="image" src="https://github.com/user-attachments/assets/75d9ffa8-991c-418e-b5a3-1bd1ee1e4ac3" />
+
 ---
 
 ## 🧩 System Overview
