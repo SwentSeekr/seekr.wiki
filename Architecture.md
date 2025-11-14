@@ -5,7 +5,6 @@
 ## Figma Diagram (screenshot)
 
 ![alt](url)
-
 ---
 
 ## 🧩 System Overview
