@@ -3,8 +3,8 @@
 ---
 
 ## Figma Diagram (screenshot)
+![diagram m2](https://github.com/user-attachments/assets/1a247f60-4caa-4725-b2f3-2a723373180a)
 
-<img width="777" height="400" alt="image" src="https://github.com/user-attachments/assets/75d9ffa8-991c-418e-b5a3-1bd1ee1e4ac3" />
 
 ---
 
